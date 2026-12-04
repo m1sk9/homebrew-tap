@@ -1,8 +1,8 @@
 class Trier < Formula
   desc "Open each URL in the browser its rule picks"
   homepage "https://github.com/m1sk9/trier"
-  url "https://github.com/m1sk9/trier/releases/download/v0.2.0/trier-aarch64-apple-darwin.tar.gz"
-  sha256 "01b2c3c7995754816f2885654c81ac15d2bc653b4669d9ad400c3f5518f8d964"
+  url "https://github.com/m1sk9/trier/releases/download/v0.3.0/trier-aarch64-apple-darwin.tar.gz"
+  sha256 "7f5ffb013f0b87ca07d457a95123e151c4364589348e5ab8af8983179351e1e0"
   license "MIT"
 
   # Only an aarch64-apple-darwin archive is published: trier registers itself
